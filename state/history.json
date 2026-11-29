@@ -1,125 +1,6 @@
 {
-  "next_fetch_id": 1795986000,
+  "next_fetch_id": 1795989600,
   "history": [
-    {
-      "change_id": 1795964400,
-      "hour": "2026-11-29 15:00 UTC",
-      "fetched_at": "2026-11-29T16:00:39Z",
-      "league": "Forbidden Rites",
-      "market_count": 1373,
-      "volume_floor": 58,
-      "candidates": [
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyModValues",
-            "Metadata/Items/Currency/CurrencyRemoveMod"
-          ],
-          "profit_pct": 300.0,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyModValues",
-              "to": "Metadata/Items/Currency/CurrencyRemoveMod",
-              "rate": 4.0,
-              "volume_from": 1241,
-              "volume_to": 5514
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyRemoveMod",
-              "to": "Metadata/Items/Currency/CurrencyModValues",
-              "rate": 1.0,
-              "volume_from": 70,
-              "volume_to": 70
-            }
-          ]
-        },
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyAddModToRare",
-            "Metadata/Items/Currency/CurrencyUpgradeToMagic",
-            "Metadata/Items/Currency/CurrencyRerollRare",
-            "Metadata/Items/Currency/CurrencyFractureRare",
-            "Metadata/Items/Currency/CurrencyModValues"
-          ],
-          "profit_pct": 134.0,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-              "to": "Metadata/Items/Currency/CurrencyUpgradeToMagic",
-              "rate": 0.5,
-              "volume_from": 357,
-              "volume_to": 263
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyUpgradeToMagic",
-              "to": "Metadata/Items/Currency/CurrencyRerollRare",
-              "rate": 0.16666666666666666,
-              "volume_from": 624,
-              "volume_to": 104
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyRerollRare",
-              "to": "Metadata/Items/Currency/CurrencyFractureRare",
-              "rate": 0.013333333333333334,
-              "volume_from": 5413,
-              "volume_to": 76
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyFractureRare",
-              "to": "Metadata/Items/Currency/CurrencyModValues",
-              "rate": 6.0,
-              "volume_from": 292,
-              "volume_to": 1874
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyModValues",
-              "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-              "rate": 351.0,
-              "volume_from": 315,
-              "volume_to": 128217
-            }
-          ]
-        },
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyModValues",
-            "Metadata/Items/Pinnacle/RitualPinnacleEffigyPiece",
-            "Metadata/Items/Currency/CurrencyRerollRare",
-            "Metadata/Items/MapFragments/CurrencyAfflictionFragment"
-          ],
-          "profit_pct": 2.9412,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyModValues",
-              "to": "Metadata/Items/Pinnacle/RitualPinnacleEffigyPiece",
-              "rate": 2.0,
-              "volume_from": 748,
-              "volume_to": 1841
-            },
-            {
-              "from": "Metadata/Items/Pinnacle/RitualPinnacleEffigyPiece",
-              "to": "Metadata/Items/Currency/CurrencyRerollRare",
-              "rate": 7.0,
-              "volume_from": 98,
-              "volume_to": 890
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyRerollRare",
-              "to": "Metadata/Items/MapFragments/CurrencyAfflictionFragment",
-              "rate": 0.029411764705882353,
-              "volume_from": 3566,
-              "volume_to": 107
-            },
-            {
-              "from": "Metadata/Items/MapFragments/CurrencyAfflictionFragment",
-              "to": "Metadata/Items/Currency/CurrencyModValues",
-              "rate": 2.5,
-              "volume_from": 375,
-              "volume_to": 1138
-            }
-          ]
-        }
-      ]
-    },
     {
       "change_id": 1795968000,
       "hour": "2026-11-29 16:00 UTC",
@@ -769,100 +650,241 @@
           ]
         }
       ]
+    },
+    {
+      "change_id": 1795986000,
+      "hour": "2026-11-29 21:00 UTC",
+      "fetched_at": "2026-11-29T22:00:47Z",
+      "league": "Forbidden Rites",
+      "market_count": 1217,
+      "volume_floor": 48,
+      "candidates": [
+        {
+          "cycle": [
+            "Metadata/Items/Currency/CurrencyAddModToMagic3",
+            "Metadata/Items/Currency/CurrencyModValues",
+            "Metadata/Items/Currency/CurrencyRerollRare",
+            "Metadata/Items/Currency/CurrencyJewelleryQualityDefences",
+            "Metadata/Items/Currency/CurrencyAddModToRare"
+          ],
+          "profit_pct": 92.0,
+          "hops": [
+            {
+              "from": "Metadata/Items/Currency/CurrencyAddModToMagic3",
+              "to": "Metadata/Items/Currency/CurrencyModValues",
+              "rate": 0.2,
+              "volume_from": 796,
+              "volume_to": 190
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyModValues",
+              "to": "Metadata/Items/Currency/CurrencyRerollRare",
+              "rate": 12.0,
+              "volume_from": 4416,
+              "volume_to": 56723
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyRerollRare",
+              "to": "Metadata/Items/Currency/CurrencyJewelleryQualityDefences",
+              "rate": 7.0,
+              "volume_from": 126,
+              "volume_to": 884
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyJewelleryQualityDefences",
+              "to": "Metadata/Items/Currency/CurrencyAddModToRare",
+              "rate": 4.0,
+              "volume_from": 54,
+              "volume_to": 577
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyAddModToRare",
+              "to": "Metadata/Items/Currency/CurrencyAddModToMagic3",
+              "rate": 0.02857142857142857,
+              "volume_from": 3405,
+              "volume_to": 109
+            }
+          ]
+        },
+        {
+          "cycle": [
+            "Metadata/Items/Currency/CurrencyAddModToRare",
+            "Metadata/Items/Currency/CurrencyJewelleryQualityMinion",
+            "Metadata/Items/Currency/CurrencyRerollRare"
+          ],
+          "profit_pct": 33.7209,
+          "hops": [
+            {
+              "from": "Metadata/Items/Currency/CurrencyAddModToRare",
+              "to": "Metadata/Items/Currency/CurrencyJewelleryQualityMinion",
+              "rate": 0.125,
+              "volume_from": 250,
+              "volume_to": 52
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyJewelleryQualityMinion",
+              "to": "Metadata/Items/Currency/CurrencyRerollRare",
+              "rate": 0.46511627906976744,
+              "volume_from": 137,
+              "volume_to": 66
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyRerollRare",
+              "to": "Metadata/Items/Currency/CurrencyAddModToRare",
+              "rate": 23.0,
+              "volume_from": 596,
+              "volume_to": 19039
+            }
+          ]
+        },
+        {
+          "cycle": [
+            "Metadata/Items/Currency/CurrencyAddModToRare",
+            "Metadata/Items/Currency/OmenSellVendorRandomise",
+            "Metadata/Items/Currency/CurrencyModValues",
+            "Metadata/Items/Currency/CurrencyRemoveMod"
+          ],
+          "profit_pct": 11.1111,
+          "hops": [
+            {
+              "from": "Metadata/Items/Currency/CurrencyAddModToRare",
+              "to": "Metadata/Items/Currency/OmenSellVendorRandomise",
+              "rate": 0.03333333333333333,
+              "volume_from": 3490,
+              "volume_to": 128
+            },
+            {
+              "from": "Metadata/Items/Currency/OmenSellVendorRandomise",
+              "to": "Metadata/Items/Currency/CurrencyModValues",
+              "rate": 0.16666666666666666,
+              "volume_from": 771,
+              "volume_to": 183
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyModValues",
+              "to": "Metadata/Items/Currency/CurrencyRemoveMod",
+              "rate": 4.0,
+              "volume_from": 563,
+              "volume_to": 2294
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyRemoveMod",
+              "to": "Metadata/Items/Currency/CurrencyAddModToRare",
+              "rate": 50.0,
+              "volume_from": 56,
+              "volume_to": 3347
+            }
+          ]
+        }
+      ]
     }
   ],
   "streaks": {
-    "Metadata/Items/Currency/CurrencyAddModToMagic3|Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyAddModToRare": {
+    "Metadata/Items/Currency/CurrencyAddModToMagic3|Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyJewelleryQualityDefences|Metadata/Items/Currency/CurrencyAddModToRare": {
       "count": 1,
-      "last_change_id": 1795982400,
-      "last_profit_pct": 99.99999999999993,
+      "last_change_id": 1795986000,
+      "last_profit_pct": 92.00000000000004,
       "alerted": false,
       "last_hops": [
         {
           "from": "Metadata/Items/Currency/CurrencyAddModToMagic3",
           "to": "Metadata/Items/Currency/CurrencyModValues",
           "rate": 0.2,
-          "volume_from": 1501,
-          "volume_to": 360
+          "volume_from": 796,
+          "volume_to": 190
         },
         {
           "from": "Metadata/Items/Currency/CurrencyModValues",
+          "to": "Metadata/Items/Currency/CurrencyRerollRare",
+          "rate": 12.0,
+          "volume_from": 4416,
+          "volume_to": 56723
+        },
+        {
+          "from": "Metadata/Items/Currency/CurrencyRerollRare",
+          "to": "Metadata/Items/Currency/CurrencyJewelleryQualityDefences",
+          "rate": 7.0,
+          "volume_from": 126,
+          "volume_to": 884
+        },
+        {
+          "from": "Metadata/Items/Currency/CurrencyJewelleryQualityDefences",
           "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "rate": 350.0,
-          "volume_from": 251,
-          "volume_to": 101492
+          "rate": 4.0,
+          "volume_from": 54,
+          "volume_to": 577
         },
         {
           "from": "Metadata/Items/Currency/CurrencyAddModToRare",
           "to": "Metadata/Items/Currency/CurrencyAddModToMagic3",
           "rate": 0.02857142857142857,
-          "volume_from": 1895,
-          "volume_to": 61
+          "volume_from": 3405,
+          "volume_to": 109
         }
       ]
     },
-    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/OmenOnChaosMapPackSize|Metadata/Items/Currency/CurrencyRerollRare": {
+    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyJewelleryQualityMinion|Metadata/Items/Currency/CurrencyRerollRare": {
       "count": 1,
-      "last_change_id": 1795982400,
-      "last_profit_pct": 37.999999999999986,
+      "last_change_id": 1795986000,
+      "last_profit_pct": 33.72093023255815,
       "alerted": false,
       "last_hops": [
         {
           "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "to": "Metadata/Items/Currency/OmenOnChaosMapPackSize",
-          "rate": 0.01,
-          "volume_from": 3432,
-          "volume_to": 82
+          "to": "Metadata/Items/Currency/CurrencyJewelleryQualityMinion",
+          "rate": 0.125,
+          "volume_from": 250,
+          "volume_to": 52
         },
         {
-          "from": "Metadata/Items/Currency/OmenOnChaosMapPackSize",
+          "from": "Metadata/Items/Currency/CurrencyJewelleryQualityMinion",
           "to": "Metadata/Items/Currency/CurrencyRerollRare",
-          "rate": 6.0,
-          "volume_from": 703,
-          "volume_to": 4506
+          "rate": 0.46511627906976744,
+          "volume_from": 137,
+          "volume_to": 66
         },
         {
           "from": "Metadata/Items/Currency/CurrencyRerollRare",
           "to": "Metadata/Items/Currency/CurrencyAddModToRare",
           "rate": 23.0,
-          "volume_from": 586,
-          "volume_to": 17051
+          "volume_from": 596,
+          "volume_to": 19039
         }
       ]
     },
-    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyUpgradeRandomly|Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyCorrupt": {
+    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/OmenSellVendorRandomise|Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyRemoveMod": {
       "count": 1,
-      "last_change_id": 1795982400,
-      "last_profit_pct": 7.14285714285714,
+      "last_change_id": 1795986000,
+      "last_profit_pct": 11.111111111111116,
       "alerted": false,
       "last_hops": [
         {
           "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "to": "Metadata/Items/Currency/CurrencyUpgradeRandomly",
-          "rate": 0.07142857142857142,
-          "volume_from": 1713,
-          "volume_to": 168
+          "to": "Metadata/Items/Currency/OmenSellVendorRandomise",
+          "rate": 0.03333333333333333,
+          "volume_from": 3490,
+          "volume_to": 128
         },
         {
-          "from": "Metadata/Items/Currency/CurrencyUpgradeRandomly",
-          "to": "Metadata/Items/Currency/CurrencyRerollRare",
-          "rate": 0.8333333333333334,
-          "volume_from": 64,
-          "volume_to": 54
+          "from": "Metadata/Items/Currency/OmenSellVendorRandomise",
+          "to": "Metadata/Items/Currency/CurrencyModValues",
+          "rate": 0.16666666666666666,
+          "volume_from": 771,
+          "volume_to": 183
         },
         {
-          "from": "Metadata/Items/Currency/CurrencyRerollRare",
-          "to": "Metadata/Items/Currency/CurrencyCorrupt",
-          "rate": 3.0,
-          "volume_from": 711,
-          "volume_to": 3227
+          "from": "Metadata/Items/Currency/CurrencyModValues",
+          "to": "Metadata/Items/Currency/CurrencyRemoveMod",
+          "rate": 4.0,
+          "volume_from": 563,
+          "volume_to": 2294
         },
         {
-          "from": "Metadata/Items/Currency/CurrencyCorrupt",
+          "from": "Metadata/Items/Currency/CurrencyRemoveMod",
           "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "rate": 6.0,
-          "volume_from": 358,
-          "volume_to": 3668
+          "rate": 50.0,
+          "volume_from": 56,
+          "volume_to": 3347
         }
       ]
     }
