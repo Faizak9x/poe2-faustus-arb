@@ -1,78 +1,6 @@
 {
-  "next_fetch_id": 1796353200,
+  "next_fetch_id": 1796356800,
   "history": [
-    {
-      "change_id": 1796331600,
-      "hour": "2026-12-03 21:00 UTC",
-      "fetched_at": "2026-12-03T22:00:39Z",
-      "league": "Forbidden Rites",
-      "market_count": 1109,
-      "volume_floor": 36,
-      "candidates": [
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyAddModToMagic3",
-            "Metadata/Items/Currency/CurrencyModValues",
-            "Metadata/Items/Currency/CurrencyAddModToRare"
-          ],
-          "profit_pct": 21.0345,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyAddModToMagic3",
-              "to": "Metadata/Items/Currency/CurrencyModValues",
-              "rate": 0.1724137931034483,
-              "volume_from": 885,
-              "volume_to": 225
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyModValues",
-              "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-              "rate": 351.0,
-              "volume_from": 170,
-              "volume_to": 66632
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-              "to": "Metadata/Items/Currency/CurrencyAddModToMagic3",
-              "rate": 0.02,
-              "volume_from": 4925,
-              "volume_to": 120
-            }
-          ]
-        },
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyAddModToRare",
-            "Metadata/Items/Currency/CurrencyRerollRare2",
-            "Metadata/Items/Currency/CurrencyRerollRare"
-          ],
-          "profit_pct": 15.3846,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-              "to": "Metadata/Items/Currency/CurrencyRerollRare2",
-              "rate": 0.015384615384615385,
-              "volume_from": 1723,
-              "volume_to": 42
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyRerollRare2",
-              "to": "Metadata/Items/Currency/CurrencyRerollRare",
-              "rate": 3.0,
-              "volume_from": 292,
-              "volume_to": 957
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyRerollRare",
-              "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-              "rate": 25.0,
-              "volume_from": 349,
-              "volume_to": 11583
-            }
-          ]
-        }
-      ]
-    },
     {
       "change_id": 1796335200,
       "hour": "2026-12-03 22:00 UTC",
@@ -315,66 +243,16 @@
           ]
         }
       ]
+    },
+    {
+      "change_id": 1796353200,
+      "hour": "2026-12-04 03:00 UTC",
+      "fetched_at": "2026-12-04T04:00:35Z",
+      "league": "Forbidden Rites",
+      "market_count": 1008,
+      "volume_floor": 40,
+      "candidates": []
     }
   ],
-  "streaks": {
-    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyUpgradeToRare|Metadata/Items/Currency/CurrencyCorrupt": {
-      "count": 1,
-      "last_change_id": 1796349600,
-      "last_profit_pct": 179.99999999999997,
-      "alerted": false,
-      "last_hops": [
-        {
-          "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "to": "Metadata/Items/Currency/CurrencyUpgradeToRare",
-          "rate": 0.3333333333333333,
-          "volume_from": 484,
-          "volume_to": 911
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyUpgradeToRare",
-          "to": "Metadata/Items/Currency/CurrencyCorrupt",
-          "rate": 2.8,
-          "volume_from": 50,
-          "volume_to": 145
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyCorrupt",
-          "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "rate": 3.0,
-          "volume_from": 536,
-          "volume_to": 2688
-        }
-      ]
-    },
-    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyAddModToRare2|Metadata/Items/Currency/CurrencyModValues": {
-      "count": 1,
-      "last_change_id": 1796349600,
-      "last_profit_pct": 65.45454545454552,
-      "alerted": false,
-      "last_hops": [
-        {
-          "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "to": "Metadata/Items/Currency/CurrencyAddModToRare2",
-          "rate": 0.09090909090909091,
-          "volume_from": 1779,
-          "volume_to": 180
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyAddModToRare2",
-          "to": "Metadata/Items/Currency/CurrencyModValues",
-          "rate": 0.05,
-          "volume_from": 740,
-          "volume_to": 43
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyModValues",
-          "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "rate": 364.0,
-          "volume_from": 140,
-          "volume_to": 58848
-        }
-      ]
-    }
-  }
+  "streaks": {}
 }
