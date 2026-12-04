@@ -1,117 +1,6 @@
 {
-  "next_fetch_id": 1796346000,
+  "next_fetch_id": 1796349600,
   "history": [
-    {
-      "change_id": 1796324400,
-      "hour": "2026-12-03 19:00 UTC",
-      "fetched_at": "2026-12-03T20:00:43Z",
-      "league": "Forbidden Rites",
-      "market_count": 1119,
-      "volume_floor": 39,
-      "candidates": [
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyIncursionMartialWeaponQuality",
-            "Metadata/Items/Currency/CurrencyModValues",
-            "Metadata/Items/Currency/CurrencyRerollRare"
-          ],
-          "profit_pct": 150.0,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyIncursionMartialWeaponQuality",
-              "to": "Metadata/Items/Currency/CurrencyModValues",
-              "rate": 1.6666666666666667,
-              "volume_from": 70,
-              "volume_to": 171
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyModValues",
-              "to": "Metadata/Items/Currency/CurrencyRerollRare",
-              "rate": 12.0,
-              "volume_from": 3639,
-              "volume_to": 46862
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyRerollRare",
-              "to": "Metadata/Items/Currency/CurrencyIncursionMartialWeaponQuality",
-              "rate": 0.125,
-              "volume_from": 843,
-              "volume_to": 117
-            }
-          ]
-        },
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyAddModToRare",
-            "Metadata/Items/Currency/OmenOnChaosMapMonsterEffectiveness",
-            "Metadata/Items/Currency/CurrencyModValues"
-          ],
-          "profit_pct": 101.1111,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-              "to": "Metadata/Items/Currency/OmenOnChaosMapMonsterEffectiveness",
-              "rate": 0.016666666666666666,
-              "volume_from": 1713,
-              "volume_to": 50
-            },
-            {
-              "from": "Metadata/Items/Currency/OmenOnChaosMapMonsterEffectiveness",
-              "to": "Metadata/Items/Currency/CurrencyModValues",
-              "rate": 0.3333333333333333,
-              "volume_from": 223,
-              "volume_to": 97
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyModValues",
-              "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-              "rate": 362.0,
-              "volume_from": 189,
-              "volume_to": 76825
-            }
-          ]
-        },
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyJewelleryQualityCaster",
-            "Metadata/Items/Currency/CurrencyRerollRare",
-            "Metadata/Items/Currency/OmenOnChaosMapMonsterRarity",
-            "Metadata/Items/Currency/CurrencyModValues"
-          ],
-          "profit_pct": 11.4286,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyJewelleryQualityCaster",
-              "to": "Metadata/Items/Currency/CurrencyRerollRare",
-              "rate": 4.0,
-              "volume_from": 48,
-              "volume_to": 417
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyRerollRare",
-              "to": "Metadata/Items/Currency/OmenOnChaosMapMonsterRarity",
-              "rate": 1.8571428571428572,
-              "volume_from": 191,
-              "volume_to": 394
-            },
-            {
-              "from": "Metadata/Items/Currency/OmenOnChaosMapMonsterRarity",
-              "to": "Metadata/Items/Currency/CurrencyModValues",
-              "rate": 0.05,
-              "volume_from": 572,
-              "volume_to": 42
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyModValues",
-              "to": "Metadata/Items/Currency/CurrencyJewelleryQualityCaster",
-              "rate": 3.0,
-              "volume_from": 75,
-              "volume_to": 234
-            }
-          ]
-        }
-      ]
-    },
     {
       "change_id": 1796328000,
       "hour": "2026-12-03 20:00 UTC",
@@ -433,37 +322,16 @@
           ]
         }
       ]
+    },
+    {
+      "change_id": 1796346000,
+      "hour": "2026-12-04 01:00 UTC",
+      "fetched_at": "2026-12-04T02:00:40Z",
+      "league": "Forbidden Rites",
+      "market_count": 1000,
+      "volume_floor": 34,
+      "candidates": []
     }
   ],
-  "streaks": {
-    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/OmenOnChaosMapMonsterEffectiveness|Metadata/Items/Currency/CurrencyModValues": {
-      "count": 1,
-      "last_change_id": 1796342400,
-      "last_profit_pct": 143.05555555555546,
-      "alerted": false,
-      "last_hops": [
-        {
-          "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "to": "Metadata/Items/Currency/OmenOnChaosMapMonsterEffectiveness",
-          "rate": 0.05555555555555555,
-          "volume_from": 1123,
-          "volume_to": 66
-        },
-        {
-          "from": "Metadata/Items/Currency/OmenOnChaosMapMonsterEffectiveness",
-          "to": "Metadata/Items/Currency/CurrencyModValues",
-          "rate": 0.125,
-          "volume_from": 375,
-          "volume_to": 133
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyModValues",
-          "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "rate": 350.0,
-          "volume_from": 167,
-          "volume_to": 69237
-        }
-      ]
-    }
-  }
+  "streaks": {}
 }
