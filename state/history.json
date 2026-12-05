@@ -1,47 +1,6 @@
 {
-  "next_fetch_id": 1796461200,
+  "next_fetch_id": 1796464800,
   "history": [
-    {
-      "change_id": 1796439600,
-      "hour": "2026-12-05 03:00 UTC",
-      "fetched_at": "2026-12-05T04:00:35Z",
-      "league": "Forbidden Rites",
-      "market_count": 1016,
-      "volume_floor": 40,
-      "candidates": [
-        {
-          "cycle": [
-            "Metadata/Items/Currency/CurrencyAddModToMagic3",
-            "Metadata/Items/Currency/CurrencyModValues",
-            "Metadata/Items/Currency/CurrencyRerollRare"
-          ],
-          "profit_pct": 20.0,
-          "hops": [
-            {
-              "from": "Metadata/Items/Currency/CurrencyAddModToMagic3",
-              "to": "Metadata/Items/Currency/CurrencyModValues",
-              "rate": 0.2,
-              "volume_from": 491,
-              "volume_to": 152
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyModValues",
-              "to": "Metadata/Items/Currency/CurrencyRerollRare",
-              "rate": 12.0,
-              "volume_from": 4511,
-              "volume_to": 56850
-            },
-            {
-              "from": "Metadata/Items/Currency/CurrencyRerollRare",
-              "to": "Metadata/Items/Currency/CurrencyAddModToMagic3",
-              "rate": 0.5,
-              "volume_from": 309,
-              "volume_to": 162
-            }
-          ]
-        }
-      ]
-    },
     {
       "change_id": 1796443200,
       "hour": "2026-12-05 04:00 UTC",
@@ -598,85 +557,91 @@
           ]
         }
       ]
+    },
+    {
+      "change_id": 1796461200,
+      "hour": "2026-12-05 09:00 UTC",
+      "fetched_at": "2026-12-05T10:00:46Z",
+      "league": "Forbidden Rites",
+      "market_count": 1070,
+      "volume_floor": 46,
+      "candidates": [
+        {
+          "cycle": [
+            "Metadata/Items/Currency/CurrencyAddModToRare",
+            "Metadata/Items/Gems/SkillGemUncut19",
+            "Metadata/Items/Currency/CurrencyModValues",
+            "Metadata/Items/Currency/CurrencyRerollRemnant"
+          ],
+          "profit_pct": 140.0,
+          "hops": [
+            {
+              "from": "Metadata/Items/Currency/CurrencyAddModToRare",
+              "to": "Metadata/Items/Gems/SkillGemUncut19",
+              "rate": 0.016666666666666666,
+              "volume_from": 270,
+              "volume_to": 47
+            },
+            {
+              "from": "Metadata/Items/Gems/SkillGemUncut19",
+              "to": "Metadata/Items/Currency/CurrencyModValues",
+              "rate": 0.5,
+              "volume_from": 61,
+              "volume_to": 60
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyModValues",
+              "to": "Metadata/Items/Currency/CurrencyRerollRemnant",
+              "rate": 9.0,
+              "volume_from": 50,
+              "volume_to": 466
+            },
+            {
+              "from": "Metadata/Items/Currency/CurrencyRerollRemnant",
+              "to": "Metadata/Items/Currency/CurrencyAddModToRare",
+              "rate": 32.0,
+              "volume_from": 72,
+              "volume_to": 2339
+            }
+          ]
+        }
+      ]
     }
   ],
   "streaks": {
-    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/OmenOnDeathPreventExpLoss|Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/CurrencyVerisiumMetal1": {
+    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Gems/SkillGemUncut19|Metadata/Items/Currency/CurrencyModValues|Metadata/Items/Currency/CurrencyRerollRemnant": {
       "count": 1,
-      "last_change_id": 1796457600,
-      "last_profit_pct": 63.800000000000104,
+      "last_change_id": 1796461200,
+      "last_profit_pct": 140.00000000000009,
       "alerted": false,
       "last_hops": [
         {
           "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "to": "Metadata/Items/Currency/OmenOnDeathPreventExpLoss",
-          "rate": 0.02,
-          "volume_from": 2993,
-          "volume_to": 78
+          "to": "Metadata/Items/Gems/SkillGemUncut19",
+          "rate": 0.016666666666666666,
+          "volume_from": 270,
+          "volume_to": 47
         },
         {
-          "from": "Metadata/Items/Currency/OmenOnDeathPreventExpLoss",
-          "to": "Metadata/Items/Currency/CurrencyRerollRare",
-          "rate": 3.0,
-          "volume_from": 45,
-          "volume_to": 169
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyRerollRare",
-          "to": "Metadata/Items/Currency/CurrencyVerisiumMetal1",
-          "rate": 2184.0,
-          "volume_from": 73,
-          "volume_to": 178082
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyVerisiumMetal1",
-          "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "rate": 0.0125,
-          "volume_from": 10665,
-          "volume_to": 176
-        }
-      ]
-    },
-    "Metadata/Items/Currency/CurrencyAddModToRare|Metadata/Items/Currency/CurrencyUpgradeToRare|Metadata/Items/Currency/CurrencyRerollRare|Metadata/Items/Currency/Ritual/RitualPinnacleKey|Metadata/Items/Currency/CurrencyModValues": {
-      "count": 1,
-      "last_change_id": 1796457600,
-      "last_profit_pct": 8.80000000000003,
-      "alerted": false,
-      "last_hops": [
-        {
-          "from": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "to": "Metadata/Items/Currency/CurrencyUpgradeToRare",
-          "rate": 0.2,
-          "volume_from": 1069,
-          "volume_to": 275
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyUpgradeToRare",
-          "to": "Metadata/Items/Currency/CurrencyRerollRare",
-          "rate": 0.2,
-          "volume_from": 933,
-          "volume_to": 295
-        },
-        {
-          "from": "Metadata/Items/Currency/CurrencyRerollRare",
-          "to": "Metadata/Items/Currency/Ritual/RitualPinnacleKey",
-          "rate": 0.04,
-          "volume_from": 807,
-          "volume_to": 43
-        },
-        {
-          "from": "Metadata/Items/Currency/Ritual/RitualPinnacleKey",
+          "from": "Metadata/Items/Gems/SkillGemUncut19",
           "to": "Metadata/Items/Currency/CurrencyModValues",
-          "rate": 2.0,
-          "volume_from": 63,
-          "volume_to": 147
+          "rate": 0.5,
+          "volume_from": 61,
+          "volume_to": 60
         },
         {
           "from": "Metadata/Items/Currency/CurrencyModValues",
+          "to": "Metadata/Items/Currency/CurrencyRerollRemnant",
+          "rate": 9.0,
+          "volume_from": 50,
+          "volume_to": 466
+        },
+        {
+          "from": "Metadata/Items/Currency/CurrencyRerollRemnant",
           "to": "Metadata/Items/Currency/CurrencyAddModToRare",
-          "rate": 340.0,
-          "volume_from": 168,
-          "volume_to": 69518
+          "rate": 32.0,
+          "volume_from": 72,
+          "volume_to": 2339
         }
       ]
     }
